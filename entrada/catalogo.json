@@ -1,0 +1,550 @@
+{
+  "logo": "./assets/logo.svg",
+  "contato": [
+    {
+      "icones": ["phone", "whatsapp"],
+      "texto": ["48 3267.2277", "99615.1229"]
+    },
+    {
+      "icones": ["mail"],
+      "texto": ["artefatoscimentomarchi@hotmail.com"]
+    },
+    {
+      "icones": ["address"],
+      "texto": ["Rua Domenico Orsi, 229 - Besenello, Nova Trento, SC"]
+    }
+  ],
+  "secoes": {
+    "Anéis de Concreto": [
+      {
+        "nome": "Anel concreto reto 100 cm",
+        "dimensoes": "100 cm",
+        "peso": "",
+        "pcsm2": "",
+        "preco_vista": "R$100,00",
+        "preco_cartao": "R$106,00"
+      },
+      {
+        "nome": "Anel concreto ondulado 80 cm",
+        "dimensoes": "80 cm",
+        "preco_vista": "R$130,00",
+        "preco_cartao": "R$137,00"
+      },
+      {
+        "nome": "Anel concreto reto 50cm",
+        "dimensoes": "50 cm",
+        "preco_vista": "R$50,00",
+        "preco_cartao": "R$53,00"
+      },
+      {
+        "nome": "Anel concreto reto 80 cm",
+        "dimensoes": "80 cm",
+        "preco_vista": "R$70,00",
+        "preco_cartao": "R$74,00"
+      }
+    ],
+    "Blocos de Concreto": [
+      {
+        "nome": "Bloco concreto 09x19x39 cm",
+        "dimensoes": "09 x 19 x 39 cm",
+        "preco_vista": "R$3,20",
+        "preco_cartao": "R$3,40"
+      },
+      {
+        "nome": "Bloco concreto 14x19x39 cm",
+        "dimensoes": "14 x 19 x 39 cm",
+        "preco_vista": "R$3,40",
+        "preco_cartao": "R$3,60"
+      },
+      {
+        "nome": "Bloco concreto 19x19x39 cm",
+        "dimensoes": "19 x 19 x 39 cm",
+        "preco_vista": "R$5,10",
+        "preco_cartao": "R$5,40"
+      },
+      {
+        "nome": "Bloco concreto 14x19x39 cm (Com fundo e S/Encaixe)",
+        "dimensoes": "14 x 19 x 39 cm",
+        "preco_vista": "R$3,90",
+        "preco_cartao": "R$4,15"
+      },
+      {
+        "nome": "Bloco concreto 14x19x39 cm (S/Fundo e S/Encaixe)",
+        "dimensoes": "14 x 19 x 39 cm",
+        "preco_vista": "R$3,70",
+        "preco_cartao": "R$3,90"
+      },
+      {
+        "nome": "Bloco concreto (meio) 14x19x19 cm",
+        "dimensoes": "14 x 19 x 19 cm",
+        "preco_vista": "R$2,80",
+        "preco_cartao": "R$2,95"
+      },
+      {
+        "nome": "Bloco concreto canaleta 14x19x39 cm",
+        "dimensoes": "14 x 19 x 39 cm",
+        "preco_vista": "R$4,60",
+        "preco_cartao": "R$4,85"
+      }
+    ],
+    "Mourões de Concreto": [
+      {
+        "nome": "Mourão concreto reto 10x10x100 cm",
+        "dimensoes": "10 x 10 x 100 cm",
+        "preco_vista": "R$28,00",
+        "preco_cartao": "R$30,00"
+      },
+      {
+        "nome": "Mourão concreto reto 10X10X150 cm",
+        "dimensoes": "10 x 10 x 150 cm",
+        "preco_vista": "R$34,00",
+        "preco_cartao": "R$36,00"
+      },
+      {
+        "nome": "Mourão concreto reto 10x10x200 cm",
+        "dimensoes": "10 x 10 x 200 cm",
+        "preco_vista": "R$42,00",
+        "preco_cartao": "R$45,00"
+      },
+      {
+        "nome": "Mourão concreto reto 10x10x250 cm",
+        "dimensoes": "10 x 10 x 250 cm",
+        "preco_vista": "R$52,00",
+        "preco_cartao": "R$55,00"
+      },
+      {
+        "nome": "Mourão concreto alambrado 10x10x250 cm",
+        "dimensoes": "10 x 10 x 250 cm",
+        "preco_vista": "R$62,00",
+        "preco_cartao": "R$66,00"
+      },
+      {
+        "nome": "Mourão concreto alambrado 10x10x300 cm",
+        "dimensoes": "10 x 10 x 300 cm",
+        "preco_vista": "R$67,00",
+        "preco_cartao": "R$70,50"
+      },
+      {
+        "nome": "Mourão concreto reto 11X11X300 cm",
+        "dimensoes": "11 x 11 x 300 cm",
+        "preco_vista": "R$82,00",
+        "preco_cartao": "R$87,00"
+      },
+      {
+        "nome": "Mourão concreto varal 11x11x230 cm (Jogo Varal)",
+        "dimensoes": "11 x 11 x 230 cm",
+        "preco_vista": "R$245,00",
+        "preco_cartao": "R$258,00"
+      },
+      {
+        "nome": "Mourão concreto reto 13x13x300 cm (Coluna encaixe)",
+        "dimensoes": "13 x 13 x 300 cm",
+        "preco_vista": "R$220,00",
+        "preco_cartao": "R$232,00"
+      }
+    ],
+    "Meio Fio": [
+      {
+        "nome": "Meio fio concreto 09x30x80 cm (Bruto/Calçada)",
+        "dimensoes": "09 x 30 x 80 cm",
+        "preco_vista": "R$26,00",
+        "preco_cartao": "R$28,00"
+      },
+      {
+        "nome": "Meio fio concreto liso 04x25x80 cm",
+        "dimensoes": "04 x 25 x 80 cm",
+        "preco_vista": "R$26,00",
+        "preco_cartao": "R$28,00"
+      },
+      {
+        "nome": "Meio fio concreto liso 08x25x80 cm",
+        "dimensoes": "08 x 25 x 80 cm",
+        "preco_vista": "R$30,00",
+        "preco_cartao": "R$32,00"
+      },
+      {
+        "nome": "Meio fio concreto liso 10x30x80 cm",
+        "dimensoes": "10 x 30 x 80 cm",
+        "preco_vista": "R$37,00",
+        "preco_cartao": "R$39,00"
+      },
+      {
+        "nome": "Meio fio concreto reto 05x20x50 cm",
+        "dimensoes": "05 x 20 x 50 cm",
+        "preco_vista": "R$18,00",
+        "preco_cartao": "R$20,00"
+      },
+      {
+        "nome": "Meio fio concreto liso 07x20x50 cm",
+        "dimensoes": "07 x 20 x 50 cm",
+        "preco_vista": "R$19,50",
+        "preco_cartao": "R$22,50"
+      },
+      {
+        "nome": "Meio fio concreto cerquinha C/P 03x20x50 cm",
+        "dimensoes": "03 x 20 x 50 cm",
+        "preco_vista": "R$23,50",
+        "preco_cartao": "R$25,50"
+      },
+      {
+        "nome": "Meio fio concreto cerquinha S/P 03x20x50 cm",
+        "dimensoes": "03 x 20 x 50 cm",
+        "preco_vista": "R$14,00",
+        "preco_cartao": "R$16,00"
+      },
+      {
+        "nome": "Meio fio concreto jardim ondulado 04x20x80 cm",
+        "dimensoes": "04 x 20 x 80 cm",
+        "preco_vista": "R$28,00",
+        "preco_cartao": "R$29,50"
+      }
+    ],
+    "Capas e Pingadeiras": [
+      {
+        "nome": "Capa muro concreto 18x50 cm",
+        "dimensoes": "18 x 50 cm",
+        "preco_vista": "R$11,50",
+        "preco_cartao": "R$12,50"
+      },
+      {
+        "nome": "Capa muro concreto 20x50 cm",
+        "dimensoes": "20 x 50 cm",
+        "preco_vista": "R$12,50",
+        "preco_cartao": "R$13,50"
+      },
+      {
+        "nome": "Capa muro concreto 22x50 cm",
+        "dimensoes": "22 x 50 cm",
+        "preco_vista": "R$13,50",
+        "preco_cartao": "R$14,50"
+      },
+      {
+        "nome": "Capa muro concreto 25x50 cm",
+        "dimensoes": "25 x 50 cm",
+        "preco_vista": "R$17,50",
+        "preco_cartao": "R$18,50"
+      },
+      {
+        "nome": "Chapéu coluna concreto 55x55 cm",
+        "dimensoes": "55 x 55 cm",
+        "preco_vista": "R$70,00",
+        "preco_cartao": "R$74,00"
+      },
+      {
+        "nome": "Pingadeira concreto 03x17x80 cm (capa muro plana)",
+        "dimensoes": "03 x 17 x 80 cm",
+        "preco_vista": "R$18,50",
+        "preco_cartao": "R$19,50"
+      },
+      {
+        "nome": "Pingadeira concreto 03x19x80 cm (capa muro plana)",
+        "dimensoes": "03 x 19 x 80 cm",
+        "preco_vista": "R$22,50",
+        "preco_cartao": "R$24,00"
+      },
+      {
+        "nome": "Pingadeira concreto 03x21x80 cm (capa muro plana)",
+        "dimensoes": "03 x 21 x 80 cm",
+        "preco_vista": "R$21,50",
+        "preco_cartao": "R$23,00"
+      },
+      {
+        "nome": "Pingadeira concreto 03x23x80 cm (capa muro plana)",
+        "dimensoes": "03 x 23 x 80 cm",
+        "preco_vista": "R$23,50",
+        "preco_cartao": "R$25,50"
+      },
+      {
+        "nome": "Pingadeira concreto 03x26x75 cm (capa muro plana)",
+        "dimensoes": "03 x 26 x 75 cm",
+        "preco_vista": "R$24,00",
+        "preco_cartao": "R$27,50"
+      }
+    ],
+    "Pisos, Lajotas e Pisantes": [
+      {
+        "nome": "Bolachão concreto jardim 40 cm C/P",
+        "dimensoes": "40 cm",
+        "preco_vista": "R$35,00",
+        "preco_cartao": "R$37,00"
+      },
+      {
+        "nome": "Bolachão concreto jardim 40 cm S/P",
+        "dimensoes": "40 cm",
+        "preco_vista": "R$22,00",
+        "preco_cartao": "R$24,50"
+      },
+      {
+        "nome": "Dormente/Pisante concreto C/P 05x30x75 cm",
+        "dimensoes": "05 x 30 x 75 cm",
+        "preco_vista": "R$55,00",
+        "preco_cartao": "R$58,00"
+      },
+      {
+        "nome": "Dormente/Pisante concreto S/P 05x30x75 cm",
+        "dimensoes": "05 x 30 x 75 cm",
+        "preco_vista": "R$36,00",
+        "preco_cartao": "R$38,00"
+      },
+      {
+        "nome": "Dormente/Pisante concreto C/P 05x35x120 cm",
+        "dimensoes": "05 x 35 x 120 cm",
+        "preco_vista": "R$130,00",
+        "preco_cartao": "R$137,00"
+      },
+      {
+        "nome": "Dormente/Pisante concreto S/P 05x35x120 cm",
+        "dimensoes": "05 x 35 x 120 cm",
+        "preco_vista": "R$90,00",
+        "preco_cartao": "R$95,00"
+      },
+      {
+        "nome": "Lajota concreto sextavada 08x25x25 cm",
+        "dimensoes": "08 x 25 x 25 cm",
+        "preco_vista": "R$55,00",
+        "preco_cartao": "Sob Consulta"
+      },
+      {
+        "nome": "Lajota concreto sextavada lisa 05x17x17 cm",
+        "dimensoes": "05 x 17 x 17 cm",
+        "preco_vista": "R$65,00",
+        "preco_cartao": "Sob Consulta"
+      },
+      {
+        "nome": "Lajota concreto sextavada lisa 06x20x20 cm",
+        "dimensoes": "06 x 20 x 20 cm",
+        "preco_vista": "R$67,00",
+        "preco_cartao": "Sob Consulta"
+      },
+      {
+        "nome": "Concregrama concreto 07x33x43 cm",
+        "dimensoes": "07 x 33 x 43 cm",
+        "preco_vista": "R$22,50",
+        "preco_cartao": "R$24,00"
+      },
+      {
+        "nome": "Piso tátil concreto direcional 2,5x45x45 cm (vermelho)",
+        "dimensoes": "2,5 x 45 x 45 cm",
+        "preco_vista": "R$18,50",
+        "preco_cartao": "R$19,50"
+      },
+      {
+        "nome": "Piso tátil concreto direcional 2,0x25x25 cm (vermelho)",
+        "dimensoes": "2,0 x 25 x 25 cm",
+        "preco_vista": "R$11,50",
+        "preco_cartao": "R$12,50"
+      },
+      {
+        "nome": "Piso tátil concreto direcional 2,5x40x40 cm (vermelho)",
+        "dimensoes": "2,5 x 40 x 40 cm",
+        "preco_vista": "R$16,50",
+        "preco_cartao": "R$17,50"
+      },
+      {
+        "nome": "Piso tátil 06x20x20x cm (vermelho)",
+        "dimensoes": "06 x 20 x 20 cm",
+        "preco_vista": "R$5,90",
+        "preco_cartao": "R$6,20"
+      },
+      {
+        "nome": "Placa concreto calçada 2,5x45x45 cm (cru)",
+        "dimensoes": "2,5 x 45 x 45 cm",
+        "preco_vista": "R$15,50",
+        "preco_cartao": "R$16,50"
+      },
+      {
+        "nome": "Placa concreto calçada 33x33 cm",
+        "dimensoes": "33 x 33 cm",
+        "preco_vista": "R$10,50",
+        "preco_cartao": "R$12,00"
+      },
+      {
+        "nome": "Paver concreto 06x10x20 cm",
+        "dimensoes": "06 x 10 x 20 cm",
+        "preco_vista": "R$65,00",
+        "preco_cartao": "R$69,00"
+      },
+      {
+        "nome": "Paver concreto 06x10x20 cm (colorido)",
+        "dimensoes": "06 x 10 x 20 cm",
+        "preco_vista": "R$85,00",
+        "preco_cartao": "R$90,00"
+      },
+      {
+        "nome": "Pisante concreto redondo 60 cm (Girassol)",
+        "dimensoes": "60 cm",
+        "preco_vista": "R$47,00",
+        "preco_cartao": "R$49,50"
+      },
+      {
+        "nome": "Pisante concreto redondo 50 cm (Estrela)",
+        "dimensoes": "50 cm",
+        "preco_vista": "R$43,00",
+        "preco_cartao": "R$45,50"
+      },
+      {
+        "nome": "Pisante concreto 30x56,5 cm (Pé)",
+        "dimensoes": "30 x 56,5 cm",
+        "preco_vista": "R$22,00",
+        "preco_cartao": "R$23,50"
+      }
+    ],
+    "Elementos Vazados e Cobogós": [
+      {
+        "nome": "Cobogo concreto 09x30x30 cm",
+        "dimensoes": "09 x 30 x 30 cm",
+        "preco_vista": "R$28,00",
+        "preco_cartao": "R$29,50"
+      },
+      {
+        "nome": "Elemento vazado 16 furos concreto 07x40x43 cm",
+        "dimensoes": "07 x 40 x 43 cm",
+        "preco_vista": "R$36,00",
+        "preco_cartao": "R$38,00"
+      },
+      {
+        "nome": "Elemento vazado triangulo concreto 10x30x30 cm",
+        "dimensoes": "10 x 30 x 30 cm",
+        "preco_vista": "R$27,50",
+        "preco_cartao": "R$29,50"
+      },
+      {
+        "nome": "Elemento vazado 4 furos concreto 10x25x25 cm",
+        "dimensoes": "10 x 25 x 25 cm",
+        "preco_vista": "R$23,50",
+        "preco_cartao": "R$25,50"
+      },
+      {
+        "nome": "Elemento vazado concreto 07x39x39 cm",
+        "dimensoes": "07 x 39 x 39 cm",
+        "preco_vista": "R$36,00",
+        "preco_cartao": "R$38,00"
+      },
+      {
+        "nome": "Elemento vazado concreto 07x30x30 cm (Poente)",
+        "dimensoes": "07 x 30 x 30 cm",
+        "preco_vista": "R$24,00",
+        "preco_cartao": "R$26,00"
+      }
+    ],
+    "Grelhas e Calhas": [
+      {
+        "nome": "Grelha concreto 06x25x45 cm",
+        "dimensoes": "06 x 25 x 45 cm",
+        "preco_vista": "R$26,00",
+        "preco_cartao": "R$28,00"
+      },
+      {
+        "nome": "Grelha concreto 7,5x20,5x50 cm",
+        "dimensoes": "7,5 x 20,5 x 50 cm",
+        "preco_vista": "R$28,00",
+        "preco_cartao": "R$30,00"
+      },
+      {
+        "nome": "Grelha concreto 10x40x70 cm",
+        "dimensoes": "10 x 40 x 70 cm",
+        "preco_vista": "R$110,00",
+        "preco_cartao": "R$116,00"
+      },
+      {
+        "nome": "Grelha concreto 10x40x80 cm",
+        "dimensoes": "10 x 40 x 80 cm",
+        "preco_vista": "R$115,00",
+        "preco_cartao": "R$122,00"
+      },
+      {
+        "nome": "Calha concreto 13x26x80 cm",
+        "dimensoes": "13 x 26 x 80 cm",
+        "preco_vista": "R$28,50",
+        "preco_cartao": "R$30,50"
+      }
+    ],
+    "Outros Artefatos": [
+      {
+        "nome": "Balaustre concreto 12x12x60 cm",
+        "dimensoes": "12 x 12 x 60 cm",
+        "preco_vista": "R$35,00",
+        "preco_cartao": "R$37,00"
+      },
+      {
+        "nome": "Balaustre concreto 14x14x80 cm",
+        "dimensoes": "14 x 14 x 80 cm",
+        "preco_vista": "R$55,00",
+        "preco_cartao": "R$58,00"
+      },
+      {
+        "nome": "Banco concreto 1,20 mt",
+        "dimensoes": "1,20 mt",
+        "preco_vista": "R$650,00",
+        "preco_cartao": "R$685,00"
+      },
+      {
+        "nome": "Banco concreto 34x34 cm",
+        "dimensoes": "34 x 34 cm",
+        "preco_vista": "R$100,00",
+        "preco_cartao": "R$106,00"
+      },
+      {
+        "nome": "Bicicletário concreto 60x20x20 cm",
+        "dimensoes": "60 x 20 x 20 cm",
+        "preco_vista": "R$65,00",
+        "preco_cartao": "R$69,00"
+      },
+      {
+        "nome": "Caixa gordura concreto completa 40x40x40 cm (s/tampa)",
+        "dimensoes": "40 x 40 x 40 cm",
+        "preco_vista": "R$105,00",
+        "preco_cartao": "R$112,00",
+        "observacao": "Preço antigo listado acima: Vista R$135,00 / Cartão R$143,00"
+      },
+      {
+        "nome": "Cimalha concreto 02x08x165 cm P/Janela",
+        "dimensoes": "02 x 08 x 165 cm",
+        "preco_vista": "R$37,00",
+        "preco_cartao": "R$39,00"
+      },
+      {
+        "nome": "Cimalha concreto 2,5x10x175 cm P/Janela",
+        "dimensoes": "2,5 x 10 x 175 cm",
+        "preco_vista": "R$42,00",
+        "preco_cartao": "R$44,50"
+      },
+      {
+        "nome": "Gelo baiano concreto 15x17x75 cm",
+        "dimensoes": "15 x 17 x 75 cm",
+        "preco_vista": "R$35,00",
+        "preco_cartao": "R$37,00"
+      },
+      {
+        "nome": "Piquete concreto 10x10x60 cm",
+        "dimensoes": "10 x 10 x 60 cm",
+        "preco_vista": "R$18,50",
+        "preco_cartao": "R$19,50"
+      },
+      {
+        "nome": "Revestimento concreto 3D 29x29 cm (venda/m²)",
+        "dimensoes": "29 x 29 cm",
+        "preco_vista": "R$145,00",
+        "preco_cartao": "R$153,00"
+      },
+      {
+        "nome": "Revestimento concreto 3D 39x39 cm (venda/m²)",
+        "dimensoes": "39 x 39 cm",
+        "preco_vista": "R$155,00",
+        "preco_cartao": "R$163,50"
+      },
+      {
+        "nome": "Suporte concreto p/ bandeira redondo 45 cm",
+        "dimensoes": "45 cm",
+        "preco_vista": "R$46,00",
+        "preco_cartao": "R$48,50"
+      },
+      {
+        "nome": "Tampa concreto registro 15x54x54",
+        "dimensoes": "15 x 54 x 54 cm",
+        "preco_vista": "R$105,00",
+        "preco_cartao": "R$110,50"
+      }
+    ]
+  }
+}

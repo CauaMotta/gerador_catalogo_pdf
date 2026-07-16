@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        <%- cssStyles %>
+    </style>
+    <style>
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: url("<%- patternBase64 %>");
+            background-repeat: repeat;
+            background-size: 20%;
+            opacity: 0.04;
+            z-index: -1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th></th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>
+                    <div class="cardapio-container">
+
+                        <header class="header">
+                            <div class="logo-container">
+                                <img src="<%= logo %>" alt="Artefatos de Cimento Marchi">
+                            </div>
+                            <div class="info-container">
+                                <ul class="social-container">
+                                    <% contatos.forEach(contato=> { %>
+                                        <li class="social">
+                                            <% contato.iconesBase64.forEach((icone, index)=> { %>
+                                                <span>
+                                                    <img src="<%= icone %>">
+                                                </span>
+                                                <p class="text">
+                                                    <%= contato.texto[index] %>
+                                                </p>
+                                            <% }); %>
+                                        </li>
+                                    <% }); %>
+                                </ul>
+                            </div>
+                            <div class="title">
+                                <p>Catálogo de Produtos</p>
+                            </div>
+                        </header>
+
+                        <main>
+                            <% Object.keys(secoes).forEach(secao=> { %>
+                                <section class="menu">
+                                    <h2 class="menu-title">
+                                        <%= secao %>
+                                    </h2>
+
+                                    <div class="card-list">
+                                        <% secoes[secao].forEach(item=> { %>
+                                            <div class="card">
+                                                <% if (item.imagemUrl) { %>
+                                                    <div class="card-image">
+                                                        <img src="<%= item.imagemUrl %>" alt="<%= item.nome %>">
+                                                    </div>
+                                                    <% } else { %>
+                                                    <div class="card-image empty">
+                                                        <img src="<%= imageEmpty %>" alt="Imagem">
+                                                        <p>Foto em breve!</p>
+                                                    </div>
+                                                    <% } %>
+                                                        <div class="card-content">
+                                                            <h3 class="card-title"><%= item.nome %></h3>
+                                                            <ul class="card-desc">
+                                                                <li class="card-desc-line">
+                                                                    <p>Dimensões</p>
+                                                                    <p><%= item.dimensoes %></p>
+                                                                </li>
+                                                                <li class="card-desc-line">
+                                                                    <p>Peso</p>
+                                                                    <p><%= item.peso %></p>
+                                                                </li>
+                                                                <li class="card-desc-line">
+                                                                    <p>Pcs/m²</p>
+                                                                    <p><%= item.pcsm2 %></p>
+                                                                </li>
+                                                                <li class="card-desc-line">
+                                                                    <p>Preço</p>
+                                                                    <p>
+                                                                        <span><img src="<%= icones.dollar %>" alt="Din"></span>
+                                                                        <%= item.preco_vista %>
+                                                                        <span><img src="<%= icones.card %>" alt="Card"></span>
+                                                                        <%= item.preco_cartao %>
+                                                                    </p>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                            </div>
+                                        <% }); %>
+                                    </div>
+                                </section>
+                                <% }); %>
+                        </main>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td></td>
+            </tr>
+        </tfoot>
+
+    </table>
+</body>
+
+</html>
